@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Opus1</string>
+    <string name="mhellotextview" />
+    <string name="textview">TextView</string>
+    <string name="hello_world">Hello, World!</string>
+    <string name="hola">Hola</string>
+</resources>

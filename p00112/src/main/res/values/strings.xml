@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">LaboratoryWork1</string>
+    <string name="convert">Перевести в:</string>
+    <string name="sourceData">Дано в:</string>
+    <string name="NotificationEditText">Введите значение</string>
+    <string name="k">°K</string>
+    <string name="f">°F</string>
+    <string name="c">°C</string>
+</resources>
