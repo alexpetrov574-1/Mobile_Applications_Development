@@ -26,3 +26,4 @@ rootProject.name = "MobileApplicationsDevelopment"
 include(":app")
 include(":p0011firstproject")
 include(":p00112")
+include(":laba2")
