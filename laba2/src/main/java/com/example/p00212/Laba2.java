@@ -26,7 +26,6 @@ public class Laba2 extends AppCompatActivity {
     private Spinner spinner;
 
     private TextView fullName;
-    private TextView numberOfGroup;
     private TextView companyName;
     private TextView numberContractTarget;
     private TextView cost;
@@ -46,9 +45,9 @@ public class Laba2 extends AppCompatActivity {
         });
 
         students = new Student[] {
-                new TargetStudent("Осадчий Павел Владимирович", "426-1",
+                new TargetStudent("Осадчий Павел Владимирович",
                         "Элеси", 1038273742),
-                new ContractStudent("Куртукова Екатерина Алексеевна", "134-1",
+                new ContractStudent("Куртукова Екатерина Алексеевна",
                         180000, 38223742)
         };
 
@@ -58,7 +57,6 @@ public class Laba2 extends AppCompatActivity {
         spinner = findViewById(R.id.spinner);
 
         fullName = findViewById(R.id.FullNameTextView);
-        numberOfGroup = findViewById(R.id.NumberOfGroupTextView);
         companyName = findViewById(R.id.CompanyTextView);
         numberContractTarget = findViewById(R.id.TargetContractNumberTextView);
         cost = findViewById(R.id.CostTextView);
@@ -87,7 +85,6 @@ public class Laba2 extends AppCompatActivity {
         Student currentStudent = students[position];
 
         fullName.setText(currentStudent.GetFullName());
-        numberOfGroup.setText(currentStudent.GetNumberOfGroup());
 
         switch (currentStudent.GetPropertyStudent()) {
             case "TargetStudent":
