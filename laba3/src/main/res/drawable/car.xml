@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="120dp"
+    android:viewportWidth="200"
+    android:viewportHeight="120">
+
+    <!-- Нижний прямоугольник (кузов) -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M 20,60 L 180,60 L 170,95 L 30,95 Z" />
+
+    <!-- Верхний прямоугольник (кабина) -->
+    <path
+        android:fillColor="#F44336"
+        android:pathData="M 70,40 L 130,40 L 140,60 L 60,60 Z" />
+
+    <!-- Левое колесо (круг) -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M 45,95 m -15,0 a 15,15 0 1,1 30,0 a 15,15 0 1,1 -30,0" />
+
+    <!-- Правое колесо (круг) -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M 155,95 m -15,0 a 15,15 0 1,1 30,0 a 15,15 0 1,1 -30,0" />
+
+</vector>
