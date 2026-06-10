@@ -4,15 +4,25 @@
     android:viewportWidth="200"
     android:viewportHeight="120">
 
-    <!-- Нижний прямоугольник (кузов) -->
+    <!-- Один прямоугольник (кузов) -->
     <path
         android:fillColor="#E53935"
-        android:pathData="M 20,60 L 180,60 L 170,95 L 30,95 Z" />
+        android:pathData="M 20,60 L 180,60 L 180,95 L 20,95 Z" />
 
     <!-- Верхний прямоугольник (кабина) -->
     <path
         android:fillColor="#F44336"
         android:pathData="M 70,40 L 130,40 L 140,60 L 60,60 Z" />
+
+    <!-- Левое окно -->
+    <path
+        android:fillColor="#64B5F6"
+        android:pathData="M 78,44 L 98,44 L 98,56 L 78,56 Z" />
+
+    <!-- Правое окно -->
+    <path
+        android:fillColor="#64B5F6"
+        android:pathData="M 102,44 L 122,44 L 122,56 L 102,56 Z" />
 
     <!-- Левое колесо (круг) -->
     <path
