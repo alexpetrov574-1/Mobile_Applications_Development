@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.p0011"
+    namespace = "com.example.p00412"
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
