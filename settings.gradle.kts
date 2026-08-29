@@ -25,7 +25,7 @@ dependencyResolutionManagement {
 rootProject.name = "MobileApplicationsDevelopment"
 include(":app")
 include(":p0011firstproject")
-include(":p00112")
+include(":p00115")
 include(":laba2")
 include(":laba3")
 include(":p00412")
