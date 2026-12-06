@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LaboratoryWork1.FormEditNotePage"
+             Title="Редактирование заметки">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="12">
+            <Entry x:Name="TitleEntry" Placeholder="Введите название" />
+
+            <Editor x:Name="TextEditor" Placeholder="Суть заметки" HeightRequest="200" AutoSize="Disabled" />
+
+            <Label Text="Дата и время" />
+            <HorizontalStackLayout Spacing="10">
+                <DatePicker x:Name="DatePick" />
+                <TimePicker x:Name="TimePick" Format="HH:mm" />
+            </HorizontalStackLayout>
+
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10" Margin="0,20,0,0">
+                <Button x:Name="CancelButton" Text="Отмена" />
+                <Button x:Name="SaveButton" Text="Сохранить" Grid.Column="1" />
+            </Grid>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
