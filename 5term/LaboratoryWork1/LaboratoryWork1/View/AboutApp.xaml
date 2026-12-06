@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LaboratoryWork1.AboutApp"
+             Title="О приложении">
+    <VerticalStackLayout>
+        <Label 
+            Text="(C) ТУСУР, КСУП, Петров Алексей Станиславович, 574-1, 2026"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+    </VerticalStackLayout>
+</ContentPage>
