@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LaboratoryWork1.MainPage" Title="Ежедневник">
+
+    <Grid RowDefinitions="Auto,*,Auto" Padding="15" RowSpacing="10">
+
+        <SearchBar x:Name="SearchBox" Placeholder="Поиск заметок..." />
+
+        <CollectionView x:Name="NotesList" Grid.Row="1" SelectionMode="Single">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Border Padding="10" Margin="0,4" StrokeShape="RoundRectangle 8">
+                        <VerticalStackLayout Spacing="2">
+                            <Label Text="{Binding NameOfNote}" FontSize="18" FontAttributes="Bold" />
+                            <Label Text="{Binding DateTimeOfNote, 
+                                StringFormat='Событие назначено на: {0:dd.MM.yyyy HH:mm}'}" 
+                                   FontSize="12" TextColor="Gray" />
+                            <Label Text= "{Binding DateTimeOfCreated, 
+                                StringFormat='Заметка создана: {0:dd.MM.yyyy HH:mm}'}"
+                                   FontSize="12" TextColor="Gray" />
+                            <Label Text= "{Binding DateTimeOfUpdated, 
+                                StringFormat='Заметка изменена: {0:dd.MM.yyyy HH:mm}'}" 
+                                   FontSize="12" TextColor="Gray" />
+                            <Label Text="{Binding BodyOfNote}" MaxLines="2" LineBreakMode="TailTruncation" />
+                        </VerticalStackLayout>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+            <CollectionView.EmptyView>
+                <Label Text="Заметок пока нет" HorizontalOptions="Center" VerticalOptions="Center" />
+            </CollectionView.EmptyView>
+        </CollectionView>
+
+        <Grid Grid.Row="2" ColumnDefinitions="*,*" ColumnSpacing="10">
+            <Button x:Name="EditButton" Text="Редактировать" Grid.Column="1" IsEnabled="False" />
+            <Button x:Name="AddButton"  Text="Создать" />
+        </Grid>
+    </Grid>
+
+</ContentPage>
