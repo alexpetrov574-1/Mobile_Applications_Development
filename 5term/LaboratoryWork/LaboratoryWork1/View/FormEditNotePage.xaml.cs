@@ -3,12 +3,25 @@ using LaboratoryWork1.Model;
 
 namespace LaboratoryWork1;
 
+/// <summary>
+/// Класс страницы формы для редактирования заметки. 
+/// </summary>
 [QueryProperty(nameof(Note), "Note")]
 public partial class FormEditNotePage : ContentPage
 {
+    /// <summary>
+    /// Поле сервиса заметки.
+    /// </summary>
     private readonly NotesService _service;
+
+    /// <summary>
+    /// Поле заметки.
+    /// </summary>
     private Note _note = new();
 
+    /// <summary>
+    /// Свойство заметки.
+    /// </summary>
     public Note Note
     {
         get => _note;
@@ -22,6 +35,10 @@ public partial class FormEditNotePage : ContentPage
         }
     }
 
+    /// <summary>
+    /// Конструктор класса.
+    /// </summary>
+    /// <param name="service">Сервис заметки.</param>
     public FormEditNotePage(NotesService service)
     {
         InitializeComponent();
@@ -31,6 +48,9 @@ public partial class FormEditNotePage : ContentPage
         SaveButton.Clicked += OnSaveClicked;
     }
 
+    /// <summary>
+    /// Метод обновления в GUI.
+    /// </summary>
     private void Fill()
     {
         TitleEntry.Text = _note.NameOfNote;
@@ -39,6 +59,9 @@ public partial class FormEditNotePage : ContentPage
         TimePick.Time = _note.DateTimeOfNote.TimeOfDay;
     }
 
+    /// <summary>
+    /// Обработчик события для нажатия кнопки сохранения заметки.
+    /// </summary>
     private async void OnSaveClicked(object? sender, EventArgs e)
     {
         if (string.IsNullOrWhiteSpace(TitleEntry.Text))
